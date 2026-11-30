@@ -48,7 +48,7 @@ A policymaker, bank or fintech wanting to expand access needs to know where the 
 ## 3. Data Source
 
 - **Dataset:** World Bank Global Findex 2025, Nigeria microdata (`Findex_Microdata_2025_updateNigeria.csv`).
-- **Level of data:** one row per survey respondent (individual-level microdata). The file has **780 respondents** (each with a unique ID, `wpid_random`) and **199 variables**.
+- **Level of data:** one row per survey respondent (individual-level microdata). The file has **790 respondents** (each with a unique ID, `wpid_random`) and **199 variables**.
 - **Survey year:** 2024 fieldwork (published as part of the Global Findex 2025 database). The file also records the adult population of Nigeria used for weighting (about 133.3 million adults).
 - **Access:** [The Global Findex Database 2025 (World Bank)](https://www.worldbank.org/en/publication/globalfindex). Individual-level microdata is available through the [World Bank Microdata Library](https://microdata.worldbank.org/index.php/catalog/7860).
 - **Respondents analysed:** 780 (shown on the dashboard as *Total Respondents*). 
@@ -120,7 +120,7 @@ The raw Findex file has 199 columns, so the team first selected the fields neede
 
    | Check | Expected value |
    |---|---|
-   | Total respondents | 780 |
+   | Total respondents | 790 |
    | Respondents with any account (`account` = 1) | 784 (78.4%, unweighted) |
    | Borrowed from friends or family | 587 |
    | Borrowed from a formal institution | 57 |
@@ -187,7 +187,7 @@ Slicers let a reader filter every visual on the page by **gender** and **mobile 
 <img width="1211" height="679" alt="Page 2: Usage and Barriers" src="https://github.com/user-attachments/assets/57e9b2b4-3960-41c9-abb6-a78e51104d05" />
 
 ### Insights and Recommendations
-<img width="1211" height="670" alt="Insights and Recommendations" src="https://github.com/user-attachments/assets/89204cc4-3d83-490b-8ded-eef520443e64" />
+<img width="1202" height="660" alt="Insights   Recommendation" src="https://github.com/user-attachments/assets/a7ee67ec-dcf3-445a-9f27-a0f17e6c6b0a" />
 
 ## 8. Key Findings
 
