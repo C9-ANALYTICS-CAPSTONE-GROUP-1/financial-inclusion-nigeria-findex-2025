@@ -182,8 +182,10 @@ Slicers let a reader filter every visual on the page by **gender** and **mobile 
 
 ### Page 1: Overview
 <img width="1210" height="674" alt="Page 1: Overview" src="https://github.com/user-attachments/assets/e83b3c9a-9a0f-4788-b971-c8ed485f65e1" />
+
 ### Page 2: Usage and Barriers
 <img width="1211" height="679" alt="Page 2: Usage and Barriers" src="https://github.com/user-attachments/assets/57e9b2b4-3960-41c9-abb6-a78e51104d05" />
+
 ### Insights and Recommendations
 <img width="1211" height="670" alt="Insights and Recommendations" src="https://github.com/user-attachments/assets/89204cc4-3d83-490b-8ded-eef520443e64" />
 
