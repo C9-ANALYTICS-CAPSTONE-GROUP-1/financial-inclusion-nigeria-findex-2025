@@ -5,7 +5,7 @@
 An interactive Power BI dashboard that measures how many Nigerian adults have access to formal financial services, who is being left out, and what is holding them back.
 
 <!-- Add a hero screenshot of your Homepage or Page 1 here -->
-![Dashboard preview]<img width="1211" height="670" alt="Screenshot 2026-11-30 175530" src="https://github.com/user-attachments/assets/26d92518-42a8-4aa9-ace9-daceb379459d" />
+<img width="1211" height="670" alt="Screenshot 2026-11-30 175530" src="https://github.com/user-attachments/assets/26d92518-42a8-4aa9-ace9-daceb379459d" />
 
 
 ---
