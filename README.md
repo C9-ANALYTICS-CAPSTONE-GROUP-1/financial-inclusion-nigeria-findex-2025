@@ -146,11 +146,26 @@ The raw Findex file has 199 columns, so the team first selected the fields neede
 
 
 ```DAX
-overall financial inclusion % = DIVIDE(CALCULATE(COUNTROWS('Findex_Microdata_2025_updateNigeria'), 'Findex_Microdata_2025_updateNigeria'[overall account ownership] = 1), [total respondents], 0)
+overall financial inclusion % = DIVIDE
+(CALCULATE(COUNTROWS('Findex_Microdata_2025_updateNigeria'),
+'Findex_Microdata_2025_updateNigeria'[overall account ownership] = 1),
+[total respondents], 0)
+
 total respondents = COUNTROWS('Findex_Microdata_2025_updateNigeria')
-financial exclusion % = DIVIDE(CALCULATE(COUNTROWS('Findex_Microdata_2025_updateNigeria'), 'Findex_Microdata_2025_updateNigeria'[overall account ownership] = 0), [total respondents], 0)
-mobile money account ownership % = DIVIDE(CALCULATE(COUNTROWS('Findex_Microdata_2025_updateNigeria'), 'Findex_Microdata_2025_updateNigeria'[mobile money account ownership] = 1), [total respondents], 0)
-formal savings % = DIVIDE(CALCULATE(COUNTROWS('Findex_Microdata_2025_updateNigeria'), 'Findex_Microdata_2025_updateNigeria'[saved at a financial institution] = 1), [total respondents], 0)
+financial exclusion % = DIVIDE
+(CALCULATE(COUNTROWS('Findex_Microdata_2025_updateNigeria'),
+'Findex_Microdata_2025_updateNigeria'[overall account ownership] = 0),
+ [total respondents], 0)
+
+mobile money account ownership % = DIVIDE
+(CALCULATE(COUNTROWS('Findex_Microdata_2025_updateNigeria'),
+ 'Findex_Microdata_2025_updateNigeria'[mobile money account ownership] = 1),
+ [total respondents], 0)
+
+formal savings % = DIVIDE
+(CALCULATE(COUNTROWS('Findex_Microdata_2025_updateNigeria'),
+'Findex_Microdata_2025_updateNigeria'[saved at a financial institution] = 1),
+[total respondents], 0)
 
 ```
 
@@ -165,12 +180,12 @@ formal savings % = DIVIDE(CALCULATE(COUNTROWS('Findex_Microdata_2025_updateNiger
 
 Slicers let a reader filter every visual on the page by **gender** and **mobile phone ownership**.
 
-| Page 1 | Page 2 | Insights |
-|---|---|---|
-<<img width="1210" height="674" alt="page 1" src="https://github.com/user-attachments/assets/e83b3c9a-9a0f-4788-b971-c8ed485f65e1" />
-<img width="1211" height="679" alt="Screenshot 2026-11-30 175452" src="https://github.com/user-attachments/assets/57e9b2b4-3960-41c9-abb6-a78e51104d05" />
-<img width="1211" height="670" alt="Screenshot 2026-11-30 175530" src="https://github.com/user-attachments/assets/89204cc4-3d83-490b-8ded-eef520443e64" />
- |
+### Page 1: Overview
+<img width="1210" height="674" alt="Page 1: Overview" src="https://github.com/user-attachments/assets/e83b3c9a-9a0f-4788-b971-c8ed485f65e1" />
+### Page 2: Usage and Barriers
+<img width="1211" height="679" alt="Page 2: Usage and Barriers" src="https://github.com/user-attachments/assets/57e9b2b4-3960-41c9-abb6-a78e51104d05" />
+### Insights and Recommendations
+<img width="1211" height="670" alt="Insights and Recommendations" src="https://github.com/user-attachments/assets/89204cc4-3d83-490b-8ded-eef520443e64" />
 
 ## 8. Key Findings
 
