@@ -215,7 +215,6 @@ Slicers let a reader filter every visual on the page by **gender** and **mobile 
 
 - Findings come from a **single survey** and show associations, not proof of cause. For example, internet access and digital payments move together, but this analysis does not prove one causes the other.
 - The **barrier and borrowing** charts show **counts of responses** (for example 103 and 587), which come from the subsets of people who answered those questions. They should not be compared directly with percentages that use all respondents.
-- `[State whether survey weights were used. If not, say results describe the sample and may not perfectly represent the national population.]`
 - Survey answers are **self-reported**.
 
 ## 11. How to Open the Project
